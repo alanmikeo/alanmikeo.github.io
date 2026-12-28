@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.alanmikeo.allryn",
+      "sha256_cert_fingerprints": [
+        "9F:1F:0B:70:5C:D3:A2:FB:63:B1:0F:86:1F:8D:E5:6C:BE:3F:2C:91:74:91:33:ED:ED:75:A3:6F:44:19:49:D7"
+      ]
+    }
+  }
+]
